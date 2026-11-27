@@ -14,7 +14,7 @@ export default function Footer() {
       <p className="mt-3 text-xs text-white/80">
         Feito por{" "}
         <a
-          href="https://github.com/Zzezas"
+          href="https://www.linkedin.com/in/jose-honorato/"
           target="_blank"
           rel="noopener noreferrer"
           className="underline decoration-dourado underline-offset-2 hover:text-manto"

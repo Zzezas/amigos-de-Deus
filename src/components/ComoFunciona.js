@@ -54,7 +54,7 @@ export default function ComoFunciona() {
 
         <blockquote
           data-revelar
-          className="my-16 text-center font-display text-[clamp(24px,2.2vw,34px)] leading-snug text-balance text-manto sm:my-24"
+          className="my-16 text-center font-display text-[clamp(28px,2.8vw,44px)] leading-snug text-balance text-white [-webkit-text-stroke:0.7px_currentColor] [text-shadow:0_2px_10px_rgb(14_59_54/0.45)] sm:my-24"
         >
           Mais que completar um álbum,
           <br className="hidden sm:block" /> é caminhar com Jesus.

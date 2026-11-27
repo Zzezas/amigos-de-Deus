@@ -2,8 +2,8 @@
 
 /* Cores tiradas da capa do álbum Amigos de Deus */
 :root {
-  --background: #f5efe3;
-  --foreground: #0e3b36;
+  --background: #5aa3a3;
+  --foreground: #ffffff;
 }
 
 @theme inline {
@@ -15,7 +15,7 @@
   --color-turquesa-escuro: #2d7477;
   --color-petroleo: #0e3b36;
   --color-texto: #44524f;
-  --color-dourado: #c9a24a;
+  --color-dourado: #f3dc9a;
   --color-dourado-escuro: #8a6a1f;
   --color-manto: #8e1b1f;
   --color-manto-escuro: #6e1216;
@@ -36,6 +36,7 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans), system-ui, sans-serif;
   overflow-x: hidden;
+  text-shadow: 0 1px 2px rgb(14 59 54 / 0.35);
 }
 
 ::selection {

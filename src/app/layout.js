@@ -19,7 +19,7 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: "#f5efe3",
+  themeColor: "#5aa3a3",
 };
 
 // Liga as animações de entrada só quando o navegador dá suporte e a pessoa

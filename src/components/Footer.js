@@ -1,17 +1,17 @@
 export default function Footer() {
   return (
-    <footer className="border-t border-petroleo/10 px-6 py-8 text-center text-sm text-texto">
+    <footer className="border-t border-white/20 px-6 py-8 text-center text-sm text-white/90">
       {/* ano fixo: new Date() é bloqueado no prerender pelo Cache Components */}
       <p>
         Todos os direitos reservados © 2026 Amigos de Deus · Paróquia São João
         Batista (São João da Paraúna – GO) e Paróquia Menino Jesus (Paraúna –
         GO)
       </p>
-      <p className="mx-auto mt-2 max-w-[44rem] text-xs text-texto/90">
+      <p className="mx-auto mt-2 max-w-[44rem] text-xs text-white/85">
         Obra autoral. Reprodução, cópia ou comercialização sem autorização
         expressa dos titulares dos direitos autorais não permitida.
       </p>
-      <p className="mt-3 text-xs text-texto/80">
+      <p className="mt-3 text-xs text-white/80">
         Feito por{" "}
         <a
           href="https://github.com/Zzezas"

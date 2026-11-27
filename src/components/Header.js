@@ -4,7 +4,7 @@ import { PAROQUIAS } from "@/data/paroquias";
 export default function Header() {
   return (
     <header className="fixed inset-x-0 top-[max(0.75rem,env(safe-area-inset-top))] z-50 px-3">
-      <div className="mx-auto flex w-full max-w-3xl items-center justify-between gap-3 rounded-full bg-papel/60 vidro py-1.5 pr-2 pl-4">
+      <div className="mx-auto flex w-full max-w-3xl items-center justify-between gap-3 rounded-full bg-petroleo/35 vidro py-1.5 pr-2 pl-4">
         <a
           href="#inicio"
           className="flex items-center gap-2.5"
@@ -23,11 +23,11 @@ export default function Header() {
               />
             ))}
           </span>
-          <span className="font-display text-lg tracking-wide text-petroleo">
+          <span className="font-display text-lg tracking-wide text-white">
             Amigos de Deus
           </span>
         </a>
-        <nav className="hidden gap-6 text-sm text-petroleo md:flex">
+        <nav className="hidden gap-6 text-sm text-white md:flex">
           <a href="#como-funciona" className="hover:text-manto">
             Como funciona
           </a>

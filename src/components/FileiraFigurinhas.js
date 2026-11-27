@@ -87,8 +87,8 @@ export default function FileiraFigurinhas() {
                 sizes="(max-width: 640px) 44vw, 240px"
                 className="rounded-[6%] shadow-[0_14px_30px_-14px_rgb(14_59_54/0.6)]"
               />
-              <figcaption className="mt-3 text-sm text-texto">
-                <span className="mr-1.5 text-dourado-escuro" aria-hidden="true">
+              <figcaption className="mt-3 text-sm text-white/90">
+                <span className="mr-1.5 text-dourado" aria-hidden="true">
                   ✦
                 </span>
                 {fig.nome}

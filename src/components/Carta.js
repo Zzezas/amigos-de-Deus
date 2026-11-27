@@ -7,13 +7,13 @@ export default function Carta() {
       <p
         data-revelar
         data-carga
-        className="text-xs font-medium tracking-[0.2em] text-dourado-escuro uppercase"
+        className="text-xs font-medium tracking-[0.2em] text-dourado uppercase"
       >
         Álbum de figurinhas · 2027
       </p>
       <h1
         aria-label="Um santo a cada missa de preceito"
-        className="mt-5 font-display text-[clamp(32px,3.4vw,54px)] leading-[1.08] tracking-tight text-petroleo"
+        className="mt-5 font-display text-[clamp(32px,3.4vw,54px)] leading-[1.08] tracking-tight text-white"
       >
         <span
           className="mascara"
@@ -36,10 +36,9 @@ export default function Carta() {
         data-revelar
         data-carga
         data-atraso="420"
-        className="mt-7 max-w-[34rem] text-[clamp(15px,1.1vw,17px)] leading-relaxed text-texto"
+        className="mt-7 max-w-[34rem] text-[clamp(15px,1.1vw,17px)] leading-relaxed text-white/90"
       >
-        O{" "}
-        <strong className="font-semibold text-petroleo">Amigos de Deus</strong>{" "}
+        O <strong className="font-semibold text-white">Amigos de Deus</strong>{" "}
         nasceu com um propósito especial: incentivar crianças, jovens e adultos
         a participarem da Santa Missa e, por meio dela, conhecerem cada vez mais
         a fé e a história da Igreja Católica.

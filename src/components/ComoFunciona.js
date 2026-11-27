@@ -3,9 +3,9 @@ import FileiraFigurinhas from "@/components/FileiraFigurinhas";
 const coluna =
   "mx-auto w-[min(100vw_-_44px,780px)] sm:w-[clamp(300px,43vw,780px)]";
 const paragrafo =
-  "max-w-[36rem] text-[clamp(15px,1.1vw,17px)] leading-relaxed text-texto";
-const titulo = "font-display text-[clamp(26px,2.4vw,38px)] text-petroleo";
-const subtitulo = "font-semibold text-petroleo";
+  "max-w-[36rem] text-[clamp(15px,1.1vw,17px)] leading-relaxed text-white/90";
+const titulo = "font-display text-[clamp(26px,2.4vw,38px)] text-white";
+const subtitulo = "font-semibold text-white";
 
 export default function ComoFunciona() {
   return (
@@ -123,30 +123,21 @@ export default function ComoFunciona() {
           className={`${paragrafo} mt-6 list-none space-y-3 [&>li]:relative [&>li]:pl-6`}
         >
           <li>
-            <span
-              aria-hidden="true"
-              className="absolute left-0 text-dourado-escuro"
-            >
+            <span aria-hidden="true" className="absolute left-0 text-dourado">
               ✦
             </span>
             Todos os catequizandos da Paróquia São João Batista e da Paróquia
             Menino Jesus.
           </li>
           <li>
-            <span
-              aria-hidden="true"
-              className="absolute left-0 text-dourado-escuro"
-            >
+            <span aria-hidden="true" className="absolute left-0 text-dourado">
               ✦
             </span>
             Todos os paroquianos, de qualquer idade, que desejam participar
             dessa experiência.
           </li>
           <li>
-            <span
-              aria-hidden="true"
-              className="absolute left-0 text-dourado-escuro"
-            >
+            <span aria-hidden="true" className="absolute left-0 text-dourado">
               ✦
             </span>
             Pessoas de cidades e paróquias vizinhas também podem fazer a sua

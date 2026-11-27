@@ -19,7 +19,7 @@ export const TELEFONES = [
 
 export const INSTAGRAM = [
   "paroquiameninojesusparauna",
-  "paroquiasaojoaobatsita_sjp",
+  "paroquiasaojoaobatista_sjp",
 ];
 
 export const VALORES = [

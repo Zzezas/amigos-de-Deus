@@ -63,10 +63,12 @@ body {
     0 8px 24px -12px rgb(14 59 54 / 0.35);
 }
 
-/* Padrão de leques art déco da capa */
-@utility leques {
-  background-image: url("/images/leques.svg");
-  background-size: 60px 30px;
+/* Textura oficial do álbum (leques art déco sobre turquesa) */
+@utility textura {
+  background-color: #4aa4a9;
+  background-image: url("/images/textura.webp");
+  background-position: center;
+  background-size: cover;
 }
 
 /* ---------- Animações de entrada (só com html.anim) ---------- */

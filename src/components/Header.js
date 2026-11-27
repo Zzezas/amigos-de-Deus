@@ -18,7 +18,6 @@ export default function Header() {
                 alt=""
                 width={p.largura}
                 height={p.altura}
-                preload
                 sizes="32px"
                 className="h-9 w-auto"
               />

@@ -12,7 +12,7 @@ export default function Carta() {
         Álbum de figurinhas · 2027
       </p>
       <h1
-        aria-label="Querida família, um santo a cada domingo"
+        aria-label="Um santo a cada missa de preceito"
         className="mt-5 font-display text-[clamp(32px,3.4vw,54px)] leading-[1.08] tracking-tight text-petroleo"
       >
         <span
@@ -21,7 +21,7 @@ export default function Carta() {
           data-atraso="120"
           aria-hidden="true"
         >
-          <span>Querida família,</span>
+          <span>Um santo a cada</span>
         </span>
         <span
           className="mascara"
@@ -29,7 +29,7 @@ export default function Carta() {
           data-atraso="230"
           aria-hidden="true"
         >
-          <span>um santo a cada domingo</span>
+          <span>missa de preceito</span>
         </span>
       </h1>
       <p
@@ -38,12 +38,11 @@ export default function Carta() {
         data-atraso="420"
         className="mt-7 max-w-[34rem] text-[clamp(15px,1.1vw,17px)] leading-relaxed text-texto"
       >
-        Preparamos com carinho o álbum{" "}
+        O{" "}
         <strong className="font-semibold text-petroleo">Amigos de Deus</strong>{" "}
-        para que crianças e famílias conheçam, domingo após domingo, a vida de
-        homens e mulheres que seguiram Jesus de perto. São santos de todas as
-        idades e de todos os tempos: crianças, jovens, mães, pais, padres e
-        religiosos.
+        nasceu com um propósito especial: incentivar crianças, jovens e adultos
+        a participarem da Santa Missa e, por meio dela, conhecerem cada vez mais
+        a fé e a história da Igreja Católica.
       </p>
     </section>
   );

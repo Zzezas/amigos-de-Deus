@@ -233,12 +233,12 @@ export default function AlbumOrbita() {
       aria-label="O álbum Amigos de Deus aberto, folheando suas páginas, com figurinhas de santos girando em órbita ao redor: São João Batista, São Carlo Acutis, Santa Teresinha, São Francisco de Assis, Santa Dulce dos Pobres, São João Paulo II e outros. Arraste para girar."
       className="@container relative mx-auto aspect-square w-[min(100vw_-_24px,760px)] cursor-grab touch-pan-y select-none data-[arrastando=true]:cursor-grabbing sm:w-[clamp(300px,46vw,760px)]"
     >
-      {/* Disco turquesa com leques e brilho dourado */}
+      {/* Disco com a textura oficial e brilho dourado */}
       <div
         aria-hidden="true"
-        className="absolute inset-[4%] rounded-full bg-[radial-gradient(circle_at_50%_42%,#6dbcbc_0%,var(--color-turquesa)_45%,var(--color-turquesa-escuro)_100%)] shadow-[inset_0_2px_30px_rgb(255_255_255/0.25)]"
+        className="absolute inset-[4%] overflow-hidden rounded-full textura shadow-[inset_0_2px_30px_rgb(255_255_255/0.25),0_30px_60px_-30px_rgb(14_59_54/0.5)]"
       >
-        <div className="absolute inset-0 rounded-full leques opacity-[0.13]" />
+        <div className="absolute inset-0 rounded-full bg-[radial-gradient(circle_at_50%_45%,transparent_55%,rgb(14_59_54/0.28))]" />
         <div className="absolute inset-[18%] rounded-full bg-[radial-gradient(circle,rgb(240_210_140/0.55),transparent_68%)]" />
       </div>
 

@@ -5,10 +5,10 @@ export default function Hero() {
     <section className="bg-teal-dark text-cream">
       <div className="mx-auto flex w-full max-w-5xl flex-col items-center gap-10 px-6 py-16 sm:flex-row sm:py-24">
         <div className="flex flex-1 flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <p className="text-sm font-semibold uppercase tracking-widest text-teal-light">
+          <p className="text-sm font-semibold tracking-widest text-teal-light uppercase">
             Álbum de figurinhas
           </p>
-          <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+          <h1 className="text-4xl leading-tight font-bold tracking-tight sm:text-5xl">
             Amigos de Deus
           </h1>
           <p className="max-w-md text-lg leading-relaxed text-cream/90">

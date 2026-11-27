@@ -1,0 +1,5 @@
+# Prettier já ignora o que está no .gitignore (node_modules, .next, /Images etc.)
+package-lock.json
+.impeccable/
+# Bloco gerado e reescrito pelo `next dev`
+AGENTS.md

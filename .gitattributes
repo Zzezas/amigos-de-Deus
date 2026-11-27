@@ -1,0 +1,13 @@
+# Mantém quebras de linha LF em todos os sistemas (padrão do Prettier),
+# evitando que o Git converta para CRLF no checkout no Windows.
+* text=auto eol=lf
+
+# Arquivos binários
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.mp4 binary
+*.pdf binary
